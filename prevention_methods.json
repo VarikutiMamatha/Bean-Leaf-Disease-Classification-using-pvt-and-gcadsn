@@ -1,0 +1,20 @@
+{
+  "Angular_Leaf_Spot": [
+    "Remove and destroy infected plant debris",
+    "Use certified disease-free seeds",
+    "Apply copper-based fungicides early in the season",
+    "Rotate crops with non-host plants for 2-3 years"
+  ],
+  "Bean_Rust": [
+    "Plant resistant bean varieties",
+    "Increase plant spacing for better air circulation",
+    "Apply fungicides at first sign of disease",
+    "Avoid working in fields when foliage is wet"
+  ],
+  "Healthy": [
+    "Maintain regular irrigation schedule",
+    "Apply balanced fertilization",
+    "Monitor plants regularly for early disease detection",
+    "Practice crop rotation"
+  ]
+}

@@ -1,0 +1,11 @@
+2025-11-02 12:47:18,679 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-11-02 12:47:18,703 - bean-disease-api - INFO - Model loaded successfully on startup
+2025-11-02 12:48:04,414 - bean-disease-api - INFO - Processing file: angular_leaf_spot_train.0.jpg (saved as tmp_uploads\04165bdf5e63472ea28fb36cea22fae9.jpg)
+2025-11-02 12:48:08,544 - bean-disease-api - INFO - Prediction result: angular_leaf_spot with confidence 0.3469
+2025-11-02 12:48:08,546 - bean-disease-api - INFO - Request POST /predict processed in 4.1342 seconds
+2025-11-02 12:48:50,156 - bean-disease-api - INFO - Processing file: bean_rust_train.5.jpg (saved as tmp_uploads\adbcea7a16044ca2a6295deeab763bfc.jpg)
+2025-11-02 12:48:50,372 - bean-disease-api - INFO - Prediction result: angular_leaf_spot with confidence 0.3469
+2025-11-02 12:48:50,372 - bean-disease-api - INFO - Request POST /predict processed in 0.2194 seconds
+2025-11-02 12:49:11,308 - bean-disease-api - INFO - Processing file: healthy_train.0.jpg (saved as tmp_uploads\50232c5e56d1495b97461e9efefad1ab.jpg)
+2025-11-02 12:49:11,507 - bean-disease-api - INFO - Prediction result: angular_leaf_spot with confidence 0.3467
+2025-11-02 12:49:11,507 - bean-disease-api - INFO - Request POST /predict processed in 0.2002 seconds
